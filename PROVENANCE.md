@@ -90,12 +90,15 @@ and compare against Section 3's table.
 
 ## 6. Where else these files live
 
-- **GitHub**: https://github.com/bambangsugiantoro/ — repository and exact URL
-  recorded here once published (Section 7).
-- **Zenodo DOI**: recorded here once the GitHub→Zenodo release/DOI step is
-  complete (Section 7).
+- **GitHub**: https://github.com/bambangsugiantoro/tifs-deepfake-latency-ablation
+  (public, MIT-licensed code / CC BY 4.0 data, all 10 files committed).
+- **Zenodo DOI**: recorded here once the GitHub→Zenodo sync and first release
+  are complete (Section 7) — see Section 7 for the steps the author still
+  needs to take.
 - **Google Drive**: a copy of this whole folder (code + data + this file) is
-  kept in the user's Drive for manuscript-revision purposes.
+  kept at
+  https://drive.google.com/drive/folders/1hQfU8cOPPejaw4qGuc_j7Crdyc7Qstii
+  for manuscript-revision purposes.
 - **Local PC**: a copy is also kept at
   `C:\Users\MyBook Pro L7V\Documents\tifs-deepfake-ablation\` on the author's
   own computer.
@@ -103,8 +106,26 @@ and compare against Section 3's table.
   `~/deepfake/tifs_ablation/` on `login-localhpc`
   (`hpc.uin-suka.ac.id`), SLURM job 7820.
 
-## 7. GitHub / Zenodo (filled in once created)
+## 7. GitHub / Zenodo
 
-- GitHub repository: *to be filled in after repo creation*
-- Latest GitHub release / tag: *to be filled in*
-- Zenodo DOI: *to be filled in after the GitHub→Zenodo sync and first release*
+- GitHub repository: **https://github.com/bambangsugiantoro/tifs-deepfake-latency-ablation**
+  (created and populated 2026-12-22, 1 commit, all 10 files, MIT license).
+- Latest GitHub release / tag: *none yet — create a release (e.g. `v1.0.0`)
+  once the Zenodo webhook below is enabled, since Zenodo mints a DOI from a
+  GitHub release, not from the bare repository.*
+- Zenodo DOI: *not yet minted.* To obtain one (requires the author's own
+  zenodo.org login — Claude cannot perform this step on the author's behalf):
+  1. Log in to https://zenodo.org with GitHub (or link your existing Zenodo
+     account to GitHub under Account → Linked accounts).
+  2. Go to https://zenodo.org/account/settings/github/, find
+     `tifs-deepfake-latency-ablation` in the repository list, and flip its
+     toggle **on**.
+  3. On GitHub, go to the repository's Releases page and click
+     "Draft a new release". Tag it (e.g. `v1.0.0`), title it, and publish.
+  4. Zenodo automatically archives that release and mints a DOI within a
+     few minutes; it appears on the Zenodo page for the repo
+     (https://zenodo.org/account/settings/github/repository/bambangsugiantoro/tifs-deepfake-latency-ablation)
+     and a "DOI" badge is offered for the GitHub README.
+  5. Copy the minted DOI back into this section and into `README.md`'s Data
+     Availability note, and into the manuscript's Data Availability section
+     (`paper_tifs.tex`).
