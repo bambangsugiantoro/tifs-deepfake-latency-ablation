@@ -92,9 +92,8 @@ and compare against Section 3's table.
 
 - **GitHub**: https://github.com/bambangsugiantoro/tifs-deepfake-latency-ablation
   (public, MIT-licensed code / CC BY 4.0 data, all 10 files committed).
-- **Zenodo DOI**: recorded here once the GitHub→Zenodo sync and first release
-  are complete (Section 7) — see Section 7 for the steps the author still
-  needs to take.
+- **Zenodo DOI**: **10.5281/zenodo.25538011** (https://doi.org/10.5281/zenodo.25538011),
+  archiving GitHub release `v1.0.0`. See Section 7.
 - **Google Drive**: a copy of this whole folder (code + data + this file) is
   kept at
   https://drive.google.com/drive/folders/1hQfU8cOPPejaw4qGuc_j7Crdyc7Qstii
@@ -109,23 +108,22 @@ and compare against Section 3's table.
 ## 7. GitHub / Zenodo
 
 - GitHub repository: **https://github.com/bambangsugiantoro/tifs-deepfake-latency-ablation**
-  (created and populated 2026-12-22, 1 commit, all 10 files, MIT license).
-- Latest GitHub release / tag: *none yet — create a release (e.g. `v1.0.0`)
-  once the Zenodo webhook below is enabled, since Zenodo mints a DOI from a
-  GitHub release, not from the bare repository.*
-- Zenodo DOI: *not yet minted.* To obtain one (requires the author's own
-  zenodo.org login — Claude cannot perform this step on the author's behalf):
-  1. Log in to https://zenodo.org with GitHub (or link your existing Zenodo
-     account to GitHub under Account → Linked accounts).
-  2. Go to https://zenodo.org/account/settings/github/, find
-     `tifs-deepfake-latency-ablation` in the repository list, and flip its
-     toggle **on**.
-  3. On GitHub, go to the repository's Releases page and click
-     "Draft a new release". Tag it (e.g. `v1.0.0`), title it, and publish.
-  4. Zenodo automatically archives that release and mints a DOI within a
-     few minutes; it appears on the Zenodo page for the repo
-     (https://zenodo.org/account/settings/github/repository/bambangsugiantoro/tifs-deepfake-latency-ablation)
-     and a "DOI" badge is offered for the GitHub README.
-  5. Copy the minted DOI back into this section and into `README.md`'s Data
-     Availability note, and into the manuscript's Data Availability section
+  (created and populated 2026-12-22, MIT license).
+- Latest GitHub release / tag: **v1.0.0**
+  (https://github.com/bambangsugiantoro/tifs-deepfake-latency-ablation/releases/tag/v1.0.0),
+  published 2026-12-22.
+- Zenodo DOI: **10.5281/zenodo.25538011**
+  (https://doi.org/10.5281/zenodo.25538011 → https://zenodo.org/records/25538011),
+  minted automatically by the Zenodo–GitHub integration when `v1.0.0` was
+  published. Archived file: `bambangsugiantoro/tifs-deepfake-latency-ablation-v1.0.0.zip`,
+  14.8 kB, MD5 `f7ccdf569d774c69cc7a042b803bb559`.
+- Suggested citation:
+  > Sugiantoro, B., & Hafizuddin, F. A. (2026). *bambangsugiantoro/tifs-deepfake-latency-ablation: v1.0.0 — TIFS ablation-study artifacts* (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25538011
+- Note: the Zenodo record's author metadata currently lists only
+  `bambangsugiantoro`, since Zenodo pulled author info from the GitHub
+  account rather than a citation file. To have both authors show on the
+  Zenodo record for future releases, add a `CITATION.cff` file to the repo
+  listing both authors before cutting the next release (e.g. `v1.0.1`) —
+  Zenodo will then pick it up automatically. This does not affect the DOI
+  itself, which already resolves correctly and can be cited now.
      (`paper_tifs.tex`).

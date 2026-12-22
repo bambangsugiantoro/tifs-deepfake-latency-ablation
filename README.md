@@ -34,8 +34,11 @@ sbatch submit.sh
 ## Data availability
 
 All data needed to evaluate the conclusions in the paper are included in this
-repository. A versioned, citable copy is archived on Zenodo (DOI to be added
-once minted — see `PROVENANCE.md` Section 7).
+repository. A versioned, citable copy of release `v1.0.0` is archived on
+Zenodo: **https://doi.org/10.5281/zenodo.25538011** (see `PROVENANCE.md`
+Section 7 for the full citation and archive details).
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25538011.svg)](https://doi.org/10.5281/zenodo.25538011)
 
 ## License
 
